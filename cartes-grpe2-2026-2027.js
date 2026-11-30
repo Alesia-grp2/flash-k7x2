@@ -19,7 +19,7 @@
 window.PAQUET = {
   id: "cartes-grpe2-2026-2027",
   titre: "Vocabulaire de français",
-  version: 2,
+  version: 6,
   cartes: [
     // ---------- Leçon 1 — Lundi 9/11/2026 ----------
     {
@@ -343,7 +343,8 @@ window.PAQUET = {
       lecon: "Leçon 6 — Jeudi 26/11/2026",
       mot: "une couche",
       definition: "Protection absorbante, en tissu ou en papier, que l'on place autour des fesses d'un bébé.",
-      exemples: ["J'ai oublié d'acheter des [couches] pour le bébé.", "Il faut changer la [couche] de Léa : elle est mouillée."]
+      exemples: ["J'ai oublié d'acheter des [couches] pour le bébé.", "Il faut changer la [couche] de Léa : elle est mouillée."],
+      indice: "hygiène"
     },
     {
       id: "L6-03",
@@ -379,6 +380,83 @@ window.PAQUET = {
       mot: "culotté",
       definition: "Qui ose agir ou parler sans aucune gêne, même si ce n'est pas poli.",
       exemples: ["Je trouve ce type très [culotté] : il a doublé toute la file d'attente.", "Elle est [culottée] de demander une augmentation après une semaine de travail !"]
+    },
+
+    // ---------- Leçon 7 — Lundi 30/11/2026 ----------
+    {
+      id: "L7-01",
+      lecon: "Leçon 7 — Lundi 30/11/2026",
+      mot: "s'habituer",
+      definition: "Ne plus ressentir de gêne devant une situation ou une personne nouvelle.",
+      exemples: ["Je [m'habitue] doucement au bruit de la ville.", "Les enfants [se sont habitués] à leur nouvelle école en quelques semaines."]
+    },
+    {
+      id: "L7-02",
+      lecon: "Leçon 7 — Lundi 30/11/2026",
+      mot: "rigoler",
+      definition: "Rire et s'amuser, souvent avec d'autres personnes.",
+      exemples: ["On a bien [rigolé] pendant la soirée.", "Arrête de [rigoler], c'est sérieux !"],
+      familier: true
+    },
+    {
+      id: "L7-03",
+      lecon: "Leçon 7 — Lundi 30/11/2026",
+      mot: "une rigolade",
+      definition: "Un moment où l'on rit beaucoup en s'amusant ; par extension, une chose très facile à faire.",
+      exemples: ["Avec mes cousins, les vacances ont été une vraie [rigolade].", "Cet examen, c'était de la [rigolade] : j'ai tout fini en vingt minutes."],
+      familier: true
+    },
+    {
+      id: "L7-04",
+      lecon: "Leçon 7 — Lundi 30/11/2026",
+      mot: "un patois",
+      definition: "Une façon de parler propre à une région, surtout à la campagne, différente de la langue officielle.",
+      exemples: ["Ma grand-mère parle encore le [patois] de son village.", "Dans cette vallée, les anciens se parlent en [patois]."]
+    },
+    {
+      id: "L7-05",
+      lecon: "Leçon 7 — Lundi 30/11/2026",
+      mot: "vulgaire",
+      definition: "Qui choque parce que cela manque de politesse et de bonnes manières.",
+      exemples: ["Je n'aime pas qu'il emploie des mots [vulgaires] devant les enfants.", "Sa nouvelle copine a un style très [vulgaire]."],
+      indice: "péjoratif"
+    },
+    {
+      id: "L7-06",
+      lecon: "Leçon 7 — Lundi 30/11/2026",
+      mot: "vulgaire",
+      definition: "Qui est parlé par le peuple, par la majorité des gens, et non par les savants (en parlant d'une langue).",
+      exemples: ["Le français vient du latin [vulgaire], et non du latin classique.", "Au Moyen Âge, les textes savants étaient écrits en latin, mais le peuple parlait la langue [vulgaire]."],
+      indice: "linguistique"
+    },
+    {
+      id: "L7-07",
+      lecon: "Leçon 7 — Lundi 30/11/2026",
+      mot: "aveugle",
+      definition: "Qui ne peut pas voir, parce que ses yeux ne fonctionnent pas.",
+      exemples: ["Mon grand-père est [aveugle] depuis son accident.", "Un [aveugle] lit avec ses doigts grâce à l'alphabet braille."]
+    },
+    {
+      id: "L7-08",
+      lecon: "Leçon 7 — Lundi 30/11/2026",
+      mot: "tâter",
+      definition: "Toucher avec les mains pour sentir la forme, la matière ou la dureté de quelque chose.",
+      exemples: ["Dans le noir, il [a tâté] le mur pour trouver l'interrupteur.", "Avant d'acheter les tomates, elle les [tâte] pour voir si elles sont mûres."]
+    },
+    {
+      id: "L7-09",
+      lecon: "Leçon 7 — Lundi 30/11/2026",
+      mot: "une gifle",
+      definition: "Coup donné avec la main ouverte sur la joue ; par extension, échec qui humilie.",
+      exemples: ["Elle lui a donné une [gifle] et elle est partie sans un mot.", "Ce mauvais résultat est une vraie [gifle] pour l'équipe."]
+    },
+    {
+      id: "L7-10",
+      lecon: "Leçon 7 — Lundi 30/11/2026",
+      mot: "une claque",
+      definition: "Coup donné avec la main ouverte (souvent à un enfant) ; par extension, grand choc, surprise très forte.",
+      exemples: ["Si tu continues, tu vas recevoir une [claque] !", "Ce film m'a mis une [claque] : je ne m'attendais pas du tout à ça."],
+      familier: true
     }
   ]
 };
