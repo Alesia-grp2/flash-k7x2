@@ -19,7 +19,7 @@
 window.PAQUET = {
   id: "cartes-grpe2-2026-2027",
   titre: "Vocabulaire de français",
-  version: 6,
+  version: 7,
   cartes: [
     // ---------- Leçon 1 — Lundi 9/11/2026 ----------
     {
@@ -457,6 +457,53 @@ window.PAQUET = {
       definition: "Coup donné avec la main ouverte (souvent à un enfant) ; par extension, grand choc, surprise très forte.",
       exemples: ["Si tu continues, tu vas recevoir une [claque] !", "Ce film m'a mis une [claque] : je ne m'attendais pas du tout à ça."],
       familier: true
+    },
+
+    // ---------- Leçon 8 — Jeudi 3/12/2026 ----------
+    {
+      id: "L8-01",
+      lecon: "Leçon 8 — Jeudi 3/12/2026",
+      mot: "ramasser",
+      definition: "Prendre et réunir des choses qui sont (en général) par terre.",
+      exemples: ["Il [a ramassé] le mouchoir qu’elle avait laissé tomber.", "Les enfants [ramassent] des champignons dans la forêt.", "Le professeur [a ramassé] les copies à la fin de l'examen."]
+    },
+    {
+      id: "L8-02",
+      lecon: "Leçon 8 — Jeudi 3/12/2026",
+      mot: "s'accroupir",
+      definition: "Plier les genoux pour se mettre tout près du sol, sans s'asseoir.",
+      exemples: ["Elle [s'est accroupie] pour parler à l'enfant à sa hauteur.", "Il [s'accroupit] à côté de la voiture pour changer la roue."]
+    },
+    {
+      id: "L8-03",
+      lecon: "Leçon 8 — Jeudi 3/12/2026",
+      mot: "un canapé",
+      definition: "Petite tranche de pain avec de la garniture dessus, que l'on mange avec les doigts à l'apéritif.",
+      exemples: ["Elle a préparé des [canapés] au saumon pour l'apéritif.", "Les serveurs passaient entre les invités avec des plateaux de [canapés]."],
+      indice: "amuse-gueule"
+    },
+    {
+      id: "L8-04",
+      lecon: "Leçon 8 — Jeudi 3/12/2026",
+      mot: "le cassis",
+      definition: "Petit fruit rond et noir, au goût acide, que l'on utilise pour faire des confitures et des boissons.",
+      exemples: ["Le « kir » est un apéritif contenant de la liqueur de [cassis] et du vin blanc.", "Je vais prendre un sorbet au [cassis], s'il vous plaît."],
+      indice: "fruit"
+    },
+    {
+      id: "L8-05",
+      lecon: "Leçon 8 — Jeudi 3/12/2026",
+      mot: "pétiller",
+      definition: "Produire de petites bulles qui montent à la surface d'une boisson ; au sens figuré, briller de joie ou d'envie.",
+      exemples: ["Le champagne [pétille] dans les verres : c'est la fête !", "Ses yeux [pétillent] de joie quand il parle de son voyage."]
+    },
+    {
+      id: "L8-06",
+      lecon: "Leçon 8 — Jeudi 3/12/2026",
+      mot: "la raclette",
+      definition: "Plat d'hiver où l'on fait fondre du fromage pour le manger avec des pommes de terre et de la charcuterie.",
+      exemples: ["Pour le dîner de samedi dernier, nous avons mangé une [raclette] avec nos amis.", "Dans les stations de ski, la [raclette] est un repas très populaire en hiver."],
+      indice: "cuisine"
     }
   ]
 };
