@@ -19,7 +19,7 @@
 window.PAQUET = {
   id: "cartes-grpe2-2026-2027",
   titre: "Vocabulaire de français",
-  version: 7,
+  version: 9,
   cartes: [
     // ---------- Leçon 1 — Lundi 9/11/2026 ----------
     {
@@ -504,6 +504,36 @@ window.PAQUET = {
       definition: "Plat d'hiver où l'on fait fondre du fromage pour le manger avec des pommes de terre et de la charcuterie.",
       exemples: ["Pour le dîner de samedi dernier, nous avons mangé une [raclette] avec nos amis.", "Dans les stations de ski, la [raclette] est un repas très populaire en hiver."],
       indice: "cuisine"
+    },
+
+    // ---------- Leçon 9 — Lundi 7/12/2026 ----------
+    {
+      id: "L9-01",
+      lecon: "Leçon 9 — Lundi 7/12/2026",
+      mot: "haïr",
+      definition: "Détester quelqu'un ou quelque chose avec une très grande force.",
+      exemples: ["Je [hais] les embouteillages.", "Les employés [haïssent] leur ancien patron qui les a licenciés sans explication."]
+    },
+    {
+      id: "L9-02",
+      lecon: "Leçon 9 — Lundi 7/12/2026",
+      mot: "une confrontation",
+      definition: "Rencontre directe entre des personnes ou des idées qui s'opposent, pour discuter ou se comparer.",
+      exemples: ["La [confrontation] entre les deux candidats à la télévision a été décevante.", "Pendant la guerre froide, la [confrontation] entre les deux grandes puissances a duré plus de quarante ans."]
+    },
+    {
+      id: "L9-03",
+      lecon: "Leçon 9 — Lundi 7/12/2026",
+      mot: "un hommage",
+      definition: "Marque publique de respect ou d'admiration pour quelqu'un.",
+      exemples: ["Une cérémonie a été organisée en [hommage] à l'ancien maire.", "Ce film est un [hommage] aux grands cinéastes du XXe siècle."]
+    },
+    {
+      id: "L9-04",
+      lecon: "Leçon 9 — Lundi 7/12/2026",
+      mot: "terre-à-terre",
+      definition: "Qui pense à / qui concerne des choses simples et pratiques.",
+      exemples: ["Il est très [terre-à-terre] : il ne rêve pas, il fait des listes et des budgets.", "Les conversations entre voisins sont souvent très [terre-à-terre] : les poubelles, le bruit, le stationnement."]
     }
   ]
 };
