@@ -19,7 +19,7 @@
 window.PAQUET = {
   id: "cartes-grpe2-2026-2027",
   titre: "Vocabulaire de français",
-  version: 9,
+  version: 10,
   cartes: [
     // ---------- Leçon 1 — Lundi 9/11/2026 ----------
     {
@@ -534,6 +534,71 @@ window.PAQUET = {
       mot: "terre-à-terre",
       definition: "Qui pense à / qui concerne des choses simples et pratiques.",
       exemples: ["Il est très [terre-à-terre] : il ne rêve pas, il fait des listes et des budgets.", "Les conversations entre voisins sont souvent très [terre-à-terre] : les poubelles, le bruit, le stationnement."]
+    },
+
+    // ---------- Leçon 10 — Jeudi 10/12/2026 ----------
+    {
+      id: "L10-01",
+      lecon: "Leçon 10 — Jeudi 10/12/2026",
+      mot: "mariner",
+      definition: "En parlant d'un aliment : rester longtemps dans un liquide condimenté comme du vin ou de l'huile, avant d'être cuit.",
+      exemples: ["Je laisse [mariner] la viande toute la nuit.", "Le poisson [a mariné] pendant deux heures dans du jus de citron."]
+    },
+    {
+      id: "L10-02",
+      lecon: "Leçon 10 — Jeudi 10/12/2026",
+      mot: "éplucher",
+      definition: "Enlever la peau d'un fruit ou d'un légume.",
+      exemples: ["Il faut [éplucher] les pommes de terre avant de les cuire.", "Mon fils [épluchait] une orange en regardant la télévision."]
+    },
+    {
+      id: "L10-03",
+      lecon: "Leçon 10 — Jeudi 10/12/2026",
+      mot: "assaisonner",
+      definition: "Ajouter du sel, du poivre, de l'huile ou des épices à un plat pour lui donner du goût.",
+      exemples: ["N'oublie pas d'[assaisonner] la salade avec de l'huile et du vinaigre.", "Le cuisinier [a assaisonné] la viande de sel et de poivre."]
+    },
+    {
+      id: "L10-04",
+      lecon: "Leçon 10 — Jeudi 10/12/2026",
+      mot: "égoutter",
+      definition: "Faire partir l'eau d'un aliment lavé ou cuit, par exemple avec une passoire.",
+      exemples: ["[Égouttez] les pâtes dès qu'elles sont cuites.", "Il a [égoutté] les haricots avant des le mettre dans la salade."]
+    },
+    {
+      id: "L10-05",
+      lecon: "Leçon 10 — Jeudi 10/12/2026",
+      mot: "se régaler",
+      definition: "Manger avec beaucoup de plaisir ; par extension, prendre un grand plaisir à faire quelque chose.",
+      exemples: ["Les enfants [se sont régalés] avec le gâteau au chocolat.", "Je [me régale] en lisant ce roman : il est passionnant !"]
+    },
+    {
+      id: "L10-06",
+      lecon: "Leçon 10 — Jeudi 10/12/2026",
+      mot: "une julienne (de légumes)",
+      definition: "Légumes coupés en fines bandes longues, de la forme d'une allumette.",
+      exemples: ["Pour la soupe, j'ai coupé les carottes en [julienne].", "Ce plat est servi avec une [julienne] de légumes croquants."]
+    },
+    {
+      id: "L10-07",
+      lecon: "Leçon 10 — Jeudi 10/12/2026",
+      mot: "une cocotte (cuisine)",
+      definition: "Grande casserole épaisse, avec un couvercle, dans laquelle on cuit lentement des plats.",
+      exemples: ["Elle a fait cuire le bœuf bourguignon dans une [cocotte] en fonte.", "Sors la [cocotte] du four : le poulet est prêt."]
+    },
+    {
+      id: "L10-08",
+      lecon: "Leçon 10 — Jeudi 10/12/2026",
+      mot: "éberlué",
+      definition: "Si surpris que l'on n'arrive plus à parler.",
+      exemples: ["Il est resté [éberlué] en apprenant qu'il avait gagné au loto.", "Elle nous a regardés, [éberluée], sans pouvoir dire un mot."]
+    },
+    {
+      id: "L10-09",
+      lecon: "Leçon 10 — Jeudi 10/12/2026",
+      mot: "traité (fruit, légume)",
+      definition: "Qui a reçu des produits chimiques pour le protéger des insectes ou pour le conserver plus longtemps.",
+      exemples: ["Choisis des citrons non [traités] si tu veux utiliser le zeste.", "Ces pommes ont été [traitées] avec des pesticides avant la récolte."]
     }
   ]
 };

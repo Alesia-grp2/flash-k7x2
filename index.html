@@ -71,6 +71,7 @@ summary .count{margin-left:auto;font-weight:500;color:var(--mute);font-size:.9re
 .row .t span:first-child{font-weight:600}
 .chip{font-size:.75rem;padding:1px 8px;border-radius:99px;background:var(--accent-soft);color:var(--accent);align-self:flex-start;margin-top:2px}
 .chip.new{background:var(--again);color:#fff}
+button.chip{border:0;font:inherit;font-size:.75rem;cursor:pointer}
 input[type=checkbox]{width:20px;height:20px;flex:none;accent-color:var(--accent)}
 .field{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
 .field:first-of-type{border-top:0}
@@ -237,7 +238,7 @@ var AIDE = {
         "<li>Le champ <b>Rechercher</b> en haut de la liste filtre les cartes d'après le mot lui-même ; la case <b>Rechercher partout</b> étend la recherche aux définitions, aux exemples, aux indices et aux noms de leçons. Majuscules et accents sont ignorés. Tu peux cocher les mots trouvés un par un, ou toute une leçon : seules les cartes affichées sont alors cochées.</li>",
         "<li>Un mot suivi d'un <b>astérisque</b> (par exemple « un flic* ») appartient au <b>registre familier</b> : on l'entend à l'oral entre amis, mais on l'évite à l'écrit soigné ou avec un supérieur.</li>",
         "<li>À côté de chaque mot déjà étudié, une pastille indique quand il reviendra : « À revoir », « Demain » ou « Dans n j ».</li>",
-        "<li><b>Nouveautés</b> : quand ton professeur ajoute des cartes, un badge rouge apparaît sur l'onglet « Cartes ». Les nouveaux mots et leur leçon s'affichent en rouge, avec la pastille « Nouveau », jusqu'au prochain ajout.</li></ul>"] },
+        "<li><b>Nouveautés</b> : quand ton professeur ajoute des cartes, un badge rouge apparaît sur l'onglet « Cartes ». Les nouveaux mots et leur leçon s'affichent en rouge, avec la pastille « Nouveau », tant que tu ne les as pas révisés au moins une fois. Un clic sur la pastille « Nouveau » d'un mot retire son rouge.</li></ul>"] },
       { id: 'reviser', t: "3. Réviser (onglet « Réviser »)", h: [
         "<p>L'écran d'accueil indique le nombre de cartes <b>à revoir</b> et de <b>nouvelles</b> cartes du jour. Touche « Commencer » pour lancer une séance. Une barre de progression te montre où tu en es.</p>",
         "<h3>Les deux types de cartes</h3>",
@@ -338,7 +339,7 @@ var AIDE = {
         "<li>The <b>Search</b> box at the top of the list filters the cards by the word itself; the <b>Search everywhere</b> box extends the search to definitions, examples, hints and lesson names. Capitals and accents are ignored. You can tick the matching words one by one, or a whole lesson: only the cards shown are then ticked.</li>",
         "<li>A word followed by an <b>asterisk</b> (for example « un flic* ») belongs to <b>informal (colloquial) French</b>: you hear it in everyday speech among friends, but you avoid it in careful writing or with a superior.</li>",
         "<li>Next to each word you have already studied, a label tells you when it will come back: « À revoir » (due now), « Demain » (tomorrow) or « Dans n j » (in n days).</li>",
-        "<li><b>New words:</b> when your teacher adds cards, a red badge appears on the « Cartes » tab. The new words and their lesson are shown in red, with the label « Nouveau » (New), until the next addition.</li></ul>"] },
+        "<li><b>New words:</b> when your teacher adds cards, a red badge appears on the « Cartes » tab. The new words and their lesson are shown in red, with the label « Nouveau » (New), until you have reviewed them at least once. Tapping a word's « Nouveau » label removes its red.</li></ul>"] },
       { id: 'reviser', t: '3. Review (tab « Réviser »)', h: [
         "<p>The home screen shows how many cards are <b>due</b> for review and how many <b>new</b> cards you can study today. Tap « Commencer » (Start) to begin a session. A progress bar shows where you are.</p>",
         "<h3>The two kinds of card</h3>",
@@ -588,16 +589,18 @@ function demarrer() {
   tabs.forEach(function (t) { $('#tab-' + t).addEventListener('click', function () { showTab(t); }); });
 
   // Nouveautés : à chaque ajout de cartes par le professeur, elles (et leur leçon) passent en rouge
-  // et le restent jusqu'au prochain ajout. Le badge, lui, disparaît dès que l'élève a ouvert « Cartes ».
+  // et le restent jusqu'à ce que l'élève les ait révisées. Le badge, lui, disparaît dès que l'élève a ouvert « Cartes ».
   function syncNew() {
     var fresh = allIds.filter(function (id) { return store.known.indexOf(id) < 0; });
     if (fresh.length) {
-      store.highlight = fresh;
+      // les nouveautés s'ajoutent aux précédentes ; elles ne quittent le rouge qu'une fois révisées
+      store.highlight = highlightIds().concat(fresh);
       store.highlightSeen = false;
       store.known = store.known.concat(fresh);
     }
   }
-  function highlightIds() { return (store.highlight || []).filter(function (id) { return byId[id]; }); }
+  function reviewed(id) { return [id, id + '|1', id + '|2'].some(function (k) { return store.cards[k]; }); }
+  function highlightIds() { return (store.highlight || []).filter(function (id) { return byId[id] && !reviewed(id); }); }
   function unseenCount() { return store.highlightSeen ? 0 : highlightIds().length; }
   function updateBadge() {
     var n = unseenCount(), b = $('#badge');
@@ -897,8 +900,9 @@ function demarrer() {
       det.open = !store.collapsed[g.name];
       var lessonCb = h('input', { type: 'checkbox', 'aria-label': 'Tout sélectionner : ' + g.name });
       var count = h('span', { class: 'count' });
-      var lessonIsNew = g.ids.some(function (id) { return hl[id]; });
+      var titleSpan = h('span', { class: '' }, g.name);
       function refreshHead() {
+        titleSpan.className = g.ids.some(function (id) { return hl[id]; }) ? 'fresh' : '';
         var n = g.ids.filter(function (id) { return store.selected[id]; }).length;
         count.textContent = n + ' / ' + g.ids.length;
         lessonCb.checked = n === g.ids.length;
@@ -912,20 +916,29 @@ function demarrer() {
       det.addEventListener('toggle', function () { if (filtering) return; remember(g.name, det.open); save(); syncCollapseAll(); });
       det.append(h('summary', {},
         h('span', { class: 'tri', 'aria-hidden': 'true' }), lessonCb,
-        h('span', { class: lessonIsNew ? 'fresh' : '' }, g.name), count));
+        titleSpan, count));
       g.ids.forEach(function (id) {
         var c = byId[id], s = unitState(id);
         var cb = h('input', { type: 'checkbox' });
         cb.checked = !!store.selected[id];
         cb.addEventListener('change', function () { store.selected[id] = cb.checked; save(); refreshHead(); });
         var chip = null;
-        if (hl[id]) chip = h('span', { class: 'chip new' }, 'Nouveau');
+        var wordSpan = h('span', { class: hl[id] ? 'fresh' : '' }, motAff(c));
+        if (hl[id]) {
+          chip = h('button', { class: 'chip new', type: 'button', title: 'Cliquer pour retirer le rouge', 'aria-label': 'Nouveau : marquer comme vu' }, 'Nouveau');
+          chip.addEventListener('click', function (ev) {
+            ev.preventDefault(); ev.stopPropagation();
+            store.highlight = (store.highlight || []).filter(function (x) { return x !== id; });
+            hl[id] = false; wordSpan.className = ''; chip.remove();
+            save(); refreshHead(); updateBadge();
+          });
+        }
         else if (s) {
           var d = s.due - today;
           chip = h('span', { class: 'chip' }, d <= 0 ? 'À revoir' : (d === 1 ? 'Demain' : 'Dans ' + d + ' j'));
         }
         var row = h('div', { class: 'row' },
-          h('label', {}, cb, h('span', { class: 't' }, h('span', { class: hl[id] ? 'fresh' : '' }, motAff(c)), c.indice ? h('span', { class: 'indice' }, ' (' + c.indice + ')') : null, chip)),
+          h('label', {}, cb, h('span', { class: 't' }, wordSpan, c.indice ? h('span', { class: 'indice' }, ' (' + c.indice + ')') : null, chip)),
           eyeBtn(id), speakBtn(c.mot, c.audio));
         rows[id] = row; row.cb = cb;
         det.append(row);
@@ -968,7 +981,7 @@ function demarrer() {
     everywhere.addEventListener('change', applyFilter);
 
     syncCollapseAll();
-    store.highlightSeen = true;     // le badge disparaît ; le rouge, lui, reste jusqu'au prochain ajout
+    store.highlightSeen = true;     // le badge disparaît ; le rouge, lui, reste jusqu'à la première révision de la carte
     save(); updateBadge();
   }
 
