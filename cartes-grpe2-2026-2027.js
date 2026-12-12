@@ -563,7 +563,7 @@ window.PAQUET = {
       lecon: "Leçon 10 — Jeudi 10/12/2026",
       mot: "égoutter",
       definition: "Faire partir l'eau d'un aliment lavé ou cuit, par exemple avec une passoire.",
-      exemples: ["[Égouttez] les pâtes dès qu'elles sont cuites.", "Il a [égoutté] les haricots avant des le mettre dans la salade."]
+      exemples: ["[Égouttez] les pâtes dès qu'elles sont cuites.", "Il a [égoutté] les haricots avant de les mettre dans la salade."]
     },
     {
       id: "L10-05",
