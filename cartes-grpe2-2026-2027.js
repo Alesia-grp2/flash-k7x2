@@ -19,7 +19,7 @@
 window.PAQUET = {
   id: "cartes-grpe2-2026-2027",
   titre: "Vocabulaire de français",
-  version: 10,
+  version: 11,
   cartes: [
     // ---------- Leçon 1 — Lundi 9/11/2026 ----------
     {
@@ -599,6 +599,57 @@ window.PAQUET = {
       mot: "traité (fruit, légume)",
       definition: "Qui a reçu des produits chimiques pour le protéger des insectes ou pour le conserver plus longtemps.",
       exemples: ["Choisis des citrons non [traités] si tu veux utiliser le zeste.", "Ces pommes ont été [traitées] avec des pesticides avant la récolte."]
+    },
+
+    // ---------- Leçon 11 — lundi 14/12/2026 ----------
+    {
+      id: "L11-01",
+      lecon: "Leçon 11 — lundi 14/12/2026",
+      mot: "une presqu'île",
+      definition: "Terre entourée d'eau sur presque tout son contour, et reliée au continent par un seul côté.",
+      exemples: ["Nous avons passé nos vacances sur la [presqu'île] de Crozon, en Bretagne.", "L'Italie est une grande [presqu'île] qui avance dans la mer Méditerranée."]
+    },
+    {
+      id: "L11-02",
+      lecon: "Leçon 11 — lundi 14/12/2026",
+      mot: "un sculpteur",
+      definition: "Artiste qui crée des formes en taillant de la pierre ou du bois, ou en modelant de la terre ou du métal.",
+      exemples: ["Le [sculpteur] a travaillé trois mois sur cette statue en marbre.", "Mon oncle est [sculpteur] : il sculpte le bois et la pierre."]
+    },
+    {
+      id: "L11-03",
+      lecon: "Leçon 11 — lundi 14/12/2026",
+      mot: "une marmite",
+      definition: "Grande casserole profonde, avec un couvercle, dans laquelle on prépare des soupes ou des plats pour beaucoup de personnes.",
+      exemples: ["Elle a préparé une soupe dans une grosse [marmite] pour toute la famille.", "Les enfants regardaient la [marmite] avec impatience."]
+    },
+    {
+      id: "L11-04",
+      lecon: "Leçon 11 — lundi 14/12/2026",
+      mot: "de la moelle",
+      definition: "Substance molle qui se trouve à l'intérieur des os.",
+      exemples: ["Le boucher m'a donné un os à [moelle] pour mettre dans le bouillon.", "Le médecin a parlé d'un don de [moelle] osseuse pour sauver le malade."]
+    },
+    {
+      id: "L11-05",
+      lecon: "Leçon 11 — lundi 14/12/2026",
+      mot: "falloir",
+      definition: "Être nécessaire ou obligatoire (verbe impersonnel : le sujet est toujours « il »).",
+      exemples: ["Il va [falloir] partir tôt demain matin.", "Il [a fallu] deux heures pour réparer la voiture."]
+    },
+    {
+      id: "L11-06",
+      lecon: "Leçon 11 — lundi 14/12/2026",
+      mot: "cuire",
+      definition: "En parlant d'un aliment : se transformer sous l'effet de la chaleur ; avec « faire » : chauffer un aliment pour le transformer.",
+      exemples: ["Les pâtes [cuisent] depuis dix minutes.", "Il [fait cuire] un œuf à la coque pour le petit-déjeuner."]
+    },
+    {
+      id: "L11-07",
+      lecon: "Leçon 11 — lundi 14/12/2026",
+      mot: "mijoter",
+      definition: "En parlant d'un plat : cuire lentement, à feu doux, ; avec « laisser », laisser un plat cuire ainsi.",
+      exemples: ["La blanquette [mijote] depuis une heure : on sent l'odeur dans toute la maison.", "Je [laisse mijoter] la viande pendant une heure à feu doux."]
     }
   ]
 };
