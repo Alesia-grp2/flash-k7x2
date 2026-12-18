@@ -19,7 +19,7 @@
 window.PAQUET = {
   id: "cartes-grpe2-2026-2027",
   titre: "Vocabulaire de français",
-  version: 11,
+  version: 12,
   cartes: [
     // ---------- Leçon 1 — Lundi 9/11/2026 ----------
     {
@@ -650,6 +650,57 @@ window.PAQUET = {
       mot: "mijoter",
       definition: "En parlant d'un plat : cuire lentement, à feu doux, ; avec « laisser », laisser un plat cuire ainsi.",
       exemples: ["La blanquette [mijote] depuis une heure : on sent l'odeur dans toute la maison.", "Je [laisse mijoter] la viande pendant une heure à feu doux."]
+    },
+
+    // ---------- Leçon 12 — jeudi 17/12/2026 ----------
+    {
+      id: "L12-01",
+      lecon: "Leçon 12 — jeudi 17/12/2026",
+      mot: "la ficelle",
+      definition: "Fil épais et solide, fait de plusieurs brins, que l'on utilise pour attacher des objets.",
+      exemples: ["Le boucher a attaché le rôti avec de la [ficelle].", "J'ai entouré le paquet d'une [ficelle] rouge."]
+    },
+    {
+      id: "L12-02",
+      lecon: "Leçon 12 — jeudi 17/12/2026",
+      mot: "la vaisselle",
+      definition: "Ensemble des assiettes, des verres et des plats utilisés pour manger ; par extension, le nettoyage de ces objets après le repas.",
+      exemples: ["Nous avons acheté de la [vaisselle] blanche pour le nouvel appartement.", "Je fais la [vaisselle] pendant que tu prépares le café."]
+    },
+    {
+      id: "L12-03",
+      lecon: "Leçon 12 — jeudi 17/12/2026",
+      mot: "un défi",
+      definition: "Épreuve difficile que l'on propose à quelqu'un, ou que l'on se donne, pour montrer de quoi on est capable.",
+      exemples: ["Mon frère m'a lancé un [défi] : traverser le lac à la nage.", "Elle a décidé de relever le [défi] et de courir son premier marathon."]
+    },
+    {
+      id: "L12-04",
+      lecon: "Leçon 12 — jeudi 17/12/2026",
+      mot: "savoureux",
+      definition: "Qui a un goût très agréable et très riche.",
+      exemples: ["Cette soupe aux champignons est vraiment [savoureuse].", "Les fruits mûrs du marché sont plus [savoureux] que ceux du supermarché."]
+    },
+    {
+      id: "L12-05",
+      lecon: "Leçon 12 — jeudi 17/12/2026",
+      mot: "respectif",
+      definition: "Qui concerne séparément chacune des personnes ou des choses dont on parle.",
+      exemples: ["Chacun des deux amis est rentré dans sa ville [respective].", "Les deux équipes ont présenté leurs projets [respectifs] à la direction."]
+    },
+    {
+      id: "L12-06",
+      lecon: "Leçon 12 — jeudi 17/12/2026",
+      mot: "s'éloigner",
+      definition: "Aller plus loin de quelqu'un ou de quelque chose ; au sens figuré, devenir moins proche de quelqu'un.",
+      exemples: ["[Éloigne]-toi de la fenêtre, c'est dangereux !", "Depuis qu'il a déménagé, il [s'est éloigné] de ses amis d'enfance."]
+    },
+    {
+      id: "L12-07",
+      lecon: "Leçon 12 — jeudi 17/12/2026",
+      mot: "accompli",
+      definition: "Qui a été fait jusqu'au bout ; en parlant d'une personne, qui maîtrise très bien son domaine, de façon presque parfaite.",
+      exemples: ["Regarde tous les progrès [accomplis] depuis le début de l'année !", "C'est un sportif [accompli] : il est excellent dans trois disciplines."]
     }
   ]
 };
