@@ -19,7 +19,7 @@
 window.PAQUET = {
   id: "cartes-grpe2-2026-2027",
   titre: "Vocabulaire de français",
-  version: 12,
+  version: 13,
   cartes: [
     // ---------- Leçon 1 — Lundi 9/11/2026 ----------
     {
@@ -701,6 +701,71 @@ window.PAQUET = {
       mot: "accompli",
       definition: "Qui a été fait jusqu'au bout ; en parlant d'une personne, qui maîtrise très bien son domaine, de façon presque parfaite.",
       exemples: ["Regarde tous les progrès [accomplis] depuis le début de l'année !", "C'est un sportif [accompli] : il est excellent dans trois disciplines."]
+    },
+
+    // ---------- Leçon 13 — lundi 21/12/2026 ----------
+    {
+      id: "L13-01",
+      lecon: "Leçon 13 — lundi 21/12/2026",
+      mot: "abîmer",
+      definition: "Mettre quelque chose en moins bon état, à cause d'un choc, d'un mauvais usage ou du temps.",
+      exemples: ["Ne tire pas sur ce livre, tu vas l'[abîmer] !", "Le soleil et la pluie [ont abîmé] la peinture du portail."]
+    },
+    {
+      id: "L13-02",
+      lecon: "Leçon 13 — lundi 21/12/2026",
+      mot: "froisser",
+      definition: "Faire des plis sur du papier ou du tissu en le serrant ; au sens figuré, vexer légèrement quelqu'un.",
+      exemples: ["Ne [froisse] pas ta chemise, elle vient d'être repassée !", "Ma remarque [a froissé] mon collègue, qui n'a plus rien dit de la soirée."]
+    },
+    {
+      id: "L13-03",
+      lecon: "Leçon 13 — lundi 21/12/2026",
+      mot: "un lutin",
+      definition: "Petit être imaginaire, aux oreilles pointues, qui fait des farces dans les contes.",
+      exemples: ["Mon fils croit qu'un [lutin] a caché ses chaussettes.", "Selon la légende, les [lutins] du Père Noël fabriquent les jouets."]
+    },
+    {
+      id: "L13-04",
+      lecon: "Leçon 13 — lundi 21/12/2026",
+      mot: "en bandoulière",
+      definition: "Porté en travers du corps, d'une épaule vers la hanche opposée, grâce à une longue bande.",
+      exemples: ["Elle porte son sac [en bandoulière] pour avoir les mains libres.", "Il marchait dans la rue, son appareil photo [en bandoulière]."]
+    },
+    {
+      id: "L13-05",
+      lecon: "Leçon 13 — lundi 21/12/2026",
+      mot: "un coup de foudre",
+      definition: "Amour très fort qui naît dès la première rencontre ; on l'emploie aussi pour un enthousiasme soudain pour une chose ou un lieu.",
+      exemples: ["Quand elle l'a vu, ça a été le [coup de foudre].", "J'ai eu le [coup de foudre] pour cette maison dès la première visite."]
+    },
+    {
+      id: "L13-06",
+      lecon: "Leçon 13 — lundi 21/12/2026",
+      mot: "la foi (de bonne foi)",
+      definition: "Honnêteté de quelqu'un qui croit sincèrement ce qu'il dit ou ce qu'il fait, sans vouloir tromper personne.",
+      exemples: ["Il m'a vendu cette voiture de bonne [foi] : il ne savait pas qu'elle avait un défaut.", "Je te crois : je suis sûre que tu as agi de bonne [foi]."]
+    },
+    {
+      id: "L13-07",
+      lecon: "Leçon 13 — lundi 21/12/2026",
+      mot: "une châtaigne",
+      definition: "Fruit brun d'un arbre, le châtaignier, enfermé dans une coque piquante, que l'on mange cuit.",
+      exemples: ["En automne, on ramasse des [châtaignes] dans la forêt.", "J'ai acheté des [châtaignes] grillées au marché."]
+    },
+    {
+      id: "L13-08",
+      lecon: "Leçon 13 — lundi 21/12/2026",
+      mot: "décontracté",
+      definition: "Calme et à l'aise, sans stress ni gêne ; en parlant d'une ambiance ou d'un vêtement, simple et sans formalité.",
+      exemples: ["Il est toujours très [décontracté] avant un examen.", "L'ambiance de la soirée était très [décontractée]."]
+    },
+    {
+      id: "L13-09",
+      lecon: "Leçon 13 — lundi 21/12/2026",
+      mot: "sournois",
+      definition: "Qui cache ses vraies intentions pour nuire à quelqu'un ; se dit aussi de ce qui est dangereux sans se montrer.",
+      exemples: ["Il a un sourire [sournois] et prépare toujours un mauvais coup.", "Cette maladie est [sournoise] : au début, on ne remarque rien."]
     }
   ]
 };
